@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 const { appLogger } = require('@app-core/logger');
 const validator = require('@app-core/validator');
 

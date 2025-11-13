@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 const { createHandler } = require('@app-core/server');
 const { throwAppError, ERROR_CODE } = require('@app-core/errors');
 const AuthenticationMessages = require('@app/messages/authentication');

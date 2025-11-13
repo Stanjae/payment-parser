@@ -2,6 +2,7 @@
   "name": "@app/messages",
   "version": "1.0.0",
   "description": "",
+  "type": "commonjs",
   "main": "index.js",
   "directories": {
     "doc": "docs",

@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 const { createHandler } = require('@app-core/server');
 const { appLogger } = require('@app-core/logger');
 const loginService = require('@app/services/onboarding/login');
